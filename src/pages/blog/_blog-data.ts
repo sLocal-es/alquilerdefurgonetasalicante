@@ -109,7 +109,7 @@ export const blogArticles: BlogArticle[] = [
   },
   {
     slug: 'alquiler-furgonetas-alicante-guia-completa',
-    title: 'Cómo alquilar una furgoneta en Alicante: guía 2026',
+    title: 'Cómo alquilar una furgoneta en Alicante: requisitos y precios',
     metaTitle: 'Cómo alquilar furgoneta en Alicante: requisitos y precios',
     excerpt: 'Todo lo que necesitas saber antes de alquilar una furgoneta en Alicante. Documentación, precios, seguros y consejos prácticos.',
     category: 'guia',
