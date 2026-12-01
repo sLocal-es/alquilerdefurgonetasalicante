@@ -1,7 +1,19 @@
-export const blogArticles = [
+interface BlogArticle {
+  slug: string;
+  title: string;
+  /** Title tag (< 60); si falta, el render usa `${title} | Furgonetas Alicante`. */
+  metaTitle?: string;
+  excerpt: string;
+  category: string;
+  date: string;
+  content: string;
+}
+
+export const blogArticles: BlogArticle[] = [
   {
     slug: 'mudanzas-alicante-guia-barrios',
     title: 'Cómo organizar una mudanza en Alicante por barrios',
+    metaTitle: 'Cómo organizar una mudanza en Alicante por barrios',
     excerpt: 'Qué furgoneta necesitas según tu barrio de Alicante, los permisos municipales que casi nadie conoce y trucos para cargar y aparcar sin sustos.',
     category: 'mudanzas',
     date: '2026-07-20',
@@ -98,6 +110,7 @@ export const blogArticles = [
   {
     slug: 'alquiler-furgonetas-alicante-guia-completa',
     title: 'Cómo alquilar una furgoneta en Alicante: guía 2026',
+    metaTitle: 'Cómo alquilar furgoneta en Alicante: requisitos y precios',
     excerpt: 'Todo lo que necesitas saber antes de alquilar una furgoneta en Alicante. Documentación, precios, seguros y consejos prácticos.',
     category: 'guia',
     date: '2026-07-10',
@@ -131,6 +144,7 @@ export const blogArticles = [
   {
     slug: 'cobertura-alicante-provincia',
     title: 'Zonas de cobertura en Alicante y provincia',
+    metaTitle: 'Zonas de cobertura en Alicante y provincia',
     excerpt: 'Damos servicio en toda la provincia de Alicante. Desde Elche hasta Dénia.',
     category: 'cobertura',
     date: '2026-07-05',
