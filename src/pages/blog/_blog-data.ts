@@ -1,7 +1,19 @@
-export const blogArticles = [
+interface BlogArticle {
+  slug: string;
+  title: string;
+  /** Title tag (< 60); si falta, el render usa `${title} | Furgonetas Alicante`. */
+  metaTitle?: string;
+  excerpt: string;
+  category: string;
+  date: string;
+  content: string;
+}
+
+export const blogArticles: BlogArticle[] = [
   {
     slug: 'mudanzas-alicante-guia-barrios',
     title: 'Cómo organizar una mudanza en Alicante por barrios',
+    metaTitle: 'Cómo organizar una mudanza en Alicante por barrios',
     excerpt: 'Qué furgoneta necesitas según tu barrio de Alicante, los permisos municipales que casi nadie conoce y trucos para cargar y aparcar sin sustos.',
     category: 'mudanzas',
     date: '2026-07-20',
@@ -97,7 +109,8 @@ export const blogArticles = [
   },
   {
     slug: 'alquiler-furgonetas-alicante-guia-completa',
-    title: 'Cómo alquilar una furgoneta en Alicante: guía 2026',
+    title: 'Cómo alquilar una furgoneta en Alicante: requisitos y precios',
+    metaTitle: 'Cómo alquilar furgoneta en Alicante: requisitos y precios',
     excerpt: 'Todo lo que necesitas saber antes de alquilar una furgoneta en Alicante. Documentación, precios, seguros y consejos prácticos.',
     category: 'guia',
     date: '2026-07-10',
@@ -131,13 +144,14 @@ export const blogArticles = [
   {
     slug: 'cobertura-alicante-provincia',
     title: 'Zonas de cobertura en Alicante y provincia',
+    metaTitle: 'Zonas de cobertura en Alicante y provincia',
     excerpt: 'Damos servicio en toda la provincia de Alicante. Desde Elche hasta Dénia.',
     category: 'cobertura',
     date: '2026-07-05',
     content: `<p>Nuestro servicio de alquiler de furgonetas cubre toda la provincia de Alicante. Desde la capital hasta las localidades más alejadas de la costa y el interior. Estas son las zonas donde más servicios realizamos cada mes.</p>
 
 <h2>Alicante capital y área metropolitana</h2>
-<p>La zona de mayor demanda. Cubrimos todos los barrios de la capital más las localidades del área metropolitana: <strong>San Vicente del Raspeig, Sant Joan d'Alacant, El Campello y Mutxamel</strong>. Para el norte costero tienes las páginas de <a href="/alquiler-furgonetas-san-juan-alicante/">furgonetas en San Juan de Alicante</a> y <a href="/alquiler-furgonetas-san-vicente/">furgonetas en San Vicente del Raspeig</a>. La mayoría de servicios son mudanzas de pisos y traslado de muebles, con trayectos cortos de menos de 20 km. La furgoneta pequeña y mediana son las más solicitadas aquí por la facilidad de moverse entre estas localidades conectadas.</p>
+<p>La zona de mayor demanda. Cubrimos todos los barrios de la capital más las localidades del área metropolitana: <strong>San Vicente del Raspeig, Sant Joan d'Alacant, El Campello y Mutxamel</strong>. Para el norte costero tienes las páginas de <a href="/alquiler-furgonetas-san-juan-alicante/">furgonetas en San Juan de Alicante</a> y <a href="/alquiler-furgonetas-san-vicente/">alquiler de furgonetas en San Vicente del Raspeig</a>. La mayoría de servicios son mudanzas de pisos y traslado de muebles, con trayectos cortos de menos de 20 km. La furgoneta pequeña y mediana son las más solicitadas aquí por la facilidad de moverse entre estas localidades conectadas.</p>
 
 <h2>Elche y comarca del Bajo Vinalopó</h2>
 <p>Segunda zona en volumen de servicios. <strong>Elche, Santa Pola, Crevillent</strong> y alrededores concentran muchas mudanzas de viviendas unifamiliares y traslados comerciales. La furgoneta mediana y grande son las protagonistas aquí. Elche tiene buenos accesos desde la A-70 y la circunvalación, lo que facilita las mudanzas entre pedanías.</p>
