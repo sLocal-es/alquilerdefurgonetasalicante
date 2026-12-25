@@ -18,8 +18,8 @@
   "dependencies": {
     "@astrojs/cloudflare": "^15.0.0",
     "@astrojs/sitemap": "^3.7.8",
-    "astro": "^7.5.1",
-    "wrangler": "^4.173.1"
+    "astro": "^7.5.3",
+    "wrangler": "^4.176.2"
   },
   "devDependencies": {
     "vitest": "^5.1.2"
