@@ -16,10 +16,10 @@
     "test:unit": "vitest run"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^15.0.0",
+    "@astrojs/cloudflare": "^15.0.1",
     "@astrojs/sitemap": "^3.7.8",
-    "astro": "^7.5.1",
-    "wrangler": "^4.173.1"
+    "astro": "^7.5.4",
+    "wrangler": "^4.177.0"
   },
   "devDependencies": {
     "vitest": "^5.1.2"
